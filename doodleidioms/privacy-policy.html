@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DoodleIdioms — Privacy Policy</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #141821;
+      --card: #1e222d;
+      --text: #eef1f6;
+      --muted: #b7c0d0;
+      --gold: #ffd54f;
+      --border: #2e3444;
+    }
+    body {
+      margin: 0;
+      padding: 2rem 1rem 4rem;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 2rem;
+    }
+    h1, h2 {
+      color: var(--gold);
+      line-height: 1.25;
+    }
+    h1 { margin-top: 0; font-size: 1.85rem; }
+    h2 { margin-top: 1.75rem; font-size: 1.2rem; }
+    p, li { color: var(--text); }
+    .meta { color: var(--muted); font-size: 0.95rem; }
+    code {
+      background: #141821;
+      padding: 0.12rem 0.35rem;
+      border-radius: 6px;
+      font-size: 0.9em;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>DoodleIdioms Privacy Policy</h1>
+    <p class="meta">
+      <strong>Package ID:</strong> <code>com.foxkiong.doodleidioms</code><br>
+      <strong>Effective Date:</strong> December 4, 2026
+    </p>
+
+    <p>
+      DoodleIdioms is an offline-first Chinese idiom game. Core gameplay, bundled idiom artworks, and audio run locally on your device.
+      We do not display third-party advertisements, embed third-party analytics SDKs, or require account sign-in.
+    </p>
+
+    <h2>1. Data Stored Locally on Your Device</h2>
+    <p>
+      DoodleIdioms saves your game state locally inside your device's private app storage (Room database and Jetpack DataStore):
+    </p>
+    <ul>
+      <li>Player profiles, app-generated display nicknames, scores, and idiom mastery progress</li>
+      <li>Local play-time ledger, unlocked artwork pack cache, and app preferences (such as language/script and sound settings)</li>
+    </ul>
+    <p>
+      You can delete all local data at any time by clearing the app's storage in Android Settings or uninstalling DoodleIdioms.
+    </p>
+
+    <h2>2. Optional Online Leaderboard Sync</h2>
+    <p>
+      DoodleIdioms requests <code>INTERNET</code> and <code>ACCESS_NETWORK_STATE</code> permissions solely for optional leaderboard sync and Google Play Billing.
+      When scores sync to the weekly and all-time leaderboards, only the following pseudonymous gameplay fields are transmitted to our leaderboard service:
+    </p>
+    <ul>
+      <li>An app-generated random <code>profileId</code> (UUID) and non-identifying <code>displayTag</code> nickname</li>
+      <li>Score, game mode, round duration, and week key</li>
+    </ul>
+    <p>
+      No real name, email address, phone number, precise location, contacts, or advertising ID is collected or transmitted.
+    </p>
+
+    <h2>3. Optional In-App Purchases (Google Play Billing)</h2>
+    <p>
+      DoodleIdioms offers optional one-time artwork pack purchases (<code>idiom_pack_2</code> and <code>idiom_pack_3</code>) processed entirely through Google Play Billing.
+      The developer does not receive, process, or store your payment card or billing credentials. Google's Privacy Policy governs Play Store payment processing.
+    </p>
+
+    <h2>4. Children's Privacy</h2>
+    <p>
+      DoodleIdioms is designed to be family-friendly and does not use Google Sign-In, Play Games Services, or behavioral advertising.
+      We do not knowingly collect personal information from anyone, including children under 13.
+    </p>
+
+    <h2>5. Data Deletion, Changes &amp; Contact</h2>
+    <p>
+      Updates to this Privacy Policy will be posted on this page with an updated effective date.
+      To request removal of a leaderboard entry (include your <code>displayTag</code> or <code>profileId</code>) or ask questions about this policy, contact:
+      <a href="mailto:sskiong.fox@gmail.com" style="color: var(--gold);">sskiong.fox@gmail.com</a>
+    </p>
+  </main>
+</body>
+</html>
